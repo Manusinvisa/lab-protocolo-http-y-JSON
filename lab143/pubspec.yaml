@@ -1,0 +1,33 @@
+name: sis048_lab_conexion_api
+description: "SIS048 - Lab 1.4.3: HTTP, JSON y Serialización con Freezed"
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Cliente HTTP multiplataforma
+  http: ^1.2.0
+  # Anotaciones Freezed (runtime)
+  freezed_annotation: ^2.4.1
+  # Anotaciones json_serializable (runtime)
+  json_annotation: ^4.9.0
+  # Iconos y fuentes Material
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  # Orquestador de generación de código
+  build_runner: ^2.4.8
+  # Generador de clases inmutables
+  freezed: ^2.5.2
+  # Generador de serialización JSON
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
